@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="hero">
+        <div class="hero1">
+            <h1>Udemy</h1>
+            <div class="hero--one">
+                <h1>Start learning <br> something new today.</h1>
+                <div class="unordered">
+                <ul type="none">
+                    <li> ✔ Courses from working Professionals.</li>
+                    <li> ✔ Lifetime access,learn at your pace.</li>
+                    <li> ✔ Certificates you can share</li>
+                </ul>
+                </div>
+            </div>
+        </div>
+         <div class="hero2">
+            <h2 style="color:#c98bff">Sign-Up</h2>
+             <div class="hero--two">
+            <h1 id="head-one" style="color:#56188b">Create Account</h1>
+            <p id="para-one">Sign-in to join  courses.</p>
+            <p id="para-two">Email</p>
+           <input type="email" placeholder="Enter your email">
+
+           <p id="para-three">Password</p>
+           <input type="password" placeholder="Enter your password">
+           <p id="para-four" >Signup</p>
+           </div>
+        </div>
+    </div>
+</body>
+</html>
+<style>
+    *{
+        padding:0px;
+        margin:0px;
+            font-family: "Poppins", sans-serif;
+    }
+    .hero{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .hero1{
+        background-color: #1c042c;
+        height:650px;
+        color:white;
+    }
+    .hero2{
+        background-color:white;
+    }
+    .hero--one{
+        color:white;
+       
+        display: flex;
+       justify-content: center;
+       align-items: center;
+       flex-direction: column;
+       position:relative;
+       top:150px;
+       gap:20px;
+    
+    }
+    .hero--one h1{
+        font-size: 3rem;
+    }
+   .unordered ul{
+    display:flex;
+    flex-direction: column; 
+    gap:20px;
+   }
+   .hero--two{
+    background-color: white;
+     border:1px solid #6d1fb8;
+    box-shadow: 0px 8px 16px(0,0,0,0.18);
+    width:350px;
+    height:400px;
+    border-radius: 12px;
+    position: relative;
+    top:50px;
+    left:160px;
+       box-shadow: 0px 8px 16px rgba(0,0,0,0.18);
+   }
+   #head-one{
+    margin-left:20px;
+   font-size: 2rem;
+   padding:20px;
+}
+   #para-one{
+    margin-left:20px;
+    font-size:12px;
+    color:gray;
+    /* padding:20px; */
+}
+     #para-two{
+        font-weight:500;
+        margin-left:20px;
+        margin-top:20px;
+    }  
+      #para-three{
+        font-weight:500;
+        margin-left:20px;
+        margin-top:20px;
+        } 
+        .hero--two input{
+            margin-left:60px;
+           height:30px;
+           width:200px;
+           border:1px solid grey;
+           border-radius: 12px;
+           padding-left:10px;
+        }
+        #para-four{
+            width:170px;
+            height:45px;
+            background-color: blueviolet;
+            color:white;
+            text-align: center;
+            align-content: center;
+               border-radius: 12px;
+               margin-left:80px;
+               margin-top:40px;
+        } 
+         .hero2 h2{text-align:center;align-content:center;margin-top:40px;
+        font-size: 3rem;}    
+</style>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>My Learning</title>
+</head>
+<body>
+    <div class="navbar">
+    <div class="nav">
+        <h1><span style="color:#A435F0">Û</span>demy</h1>
+         <span id="nav--three"><a href="Home.html">Home</a></span>
+      <span id="nav--three"><a href="explore.html">Explore</a></span>
+       
+       <input type="search" placeholder="search for anything">
+       <span id="nav--four"><a href="course.html">Course Detail</a></span>
+       <span id="nav--one"><a href="Login.html">Login</a></span>
+       <span id="nav--two"><a href="Signup.html">Signup</a></span>
+    </div>
+    </div>
+    <div class="main">
+        <h1>My Learnings</h1>
+    </div>
+    <div class="main1">
+        <div class="box">
+            <p>Enrolled</p>
+            <h4>3</h4>
+        </div>
+        <div class="box1">
+             <p>In Progress</p>
+            <h4>2</h4>
+        </div>
+        <div class="box2">
+             <p>Completed</p>
+            <h4>1</h4>
+        </div>
+    </div>
+      <h3 style="color:#1e0a33";font-weight:300;>Continue Watching</h3>
+    <div class="search">
+     
+      <div class="grid1">
+      <video src="video.mp4" controls autoplay loop></video>
+  </div>
+  <div class="card">
+    <span>Special Offer</span>
+    <span style="font-size:2rem">20% OFFER</span>
+    <span>on your next course </span>
+    <img src="silver-trophy-400.png ">
+  
+  </div>
+  
+  </div>
+    </div>
+    <div class="main2">
+        <div class="box3">
+         <h1> Web </h1>
+         <p style="font-size: 1rem; font-weight: 500;">Complete Web Development<br> Course</p>
+       <p style="color:rgb(43, 38, 38)">Aarnav Menon</p>
+      <div class="box4">
+        <div class="box4-fill"></div>
+      </div>
+      <p>50% Complete</p>
+      <button>Continue</button>
+        </div>
+           <div class="box5">
+             <h1>Python</h1>
+         <p style="font-size: 1rem; font-weight: 500;">Complete Python<br> Course</p>
+       <p style="color:rgb(43, 38, 38)">Aarnav Menon</p>
+      <div class="box6">
+        <div class="box6-fill"></div>
+      </div>
+      <p>75% Complete</p>
+      <button>Completed</button>
+           </div>
+            <div class="box7">
+                  <h1>Mongo DB</h1>
+         <p style="font-size: 1rem; font-weight: 500;">Complete Mongo DB<br> Course</p>
+       <p style="color:rgb(43, 38, 38)">Aarnav Menon</p>
+      <div class="box8">
+        <div class="box8-fill"></div>
+      </div>
+      <p>100% Completed</p>
+      <button>Completed</button>
+        </div>
+            </div>
+    </div>
+    </body>
+    </html>
+    <style>
+         *{
+        padding:0px;
+        margin:0px;
+            font-family: "Poppins", sans-serif;
+          
+    }
+       
+    *{
+        padding:0px;
+        margin:0px;
+         font-family: "Poppins", sans-serif;
+    }
+    .navbar{
+        width:100%;
+    }
+    .nav{
+        display:flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: white;
+        padding:10px;
+        box-shadow: 0px 2px 4px rgba(0,0,0,0.05);
+        gap:10px;
+    }
+    .nav select{
+       border:1px solid white;
+       font-weight: 700;
+    }
+    .nav input{
+        width:400px;
+        min-width:300px;
+        height:35px;
+        border-radius: 20px;
+        border:1px solid purple ;
+    }
+    .nav a{
+        text-decoration: none;
+        color:black;
+    }
+    .nav a:hover{
+        color:#C084FC;
+        cursor: pointer;
+    }
+    #nav--one{
+       width:100px;
+       min-width:100px;
+       padding:10px;
+       border-radius: 12px;
+       text-align: center;
+       height:auto;
+      border:1px solid #A435F0;
+    }
+    #nav--one:hover{
+        background-color:#A435F0;
+        cursor: pointer;
+            }
+    #nav--two{
+         width:100px;
+       min-width:100px;
+       padding:10px;
+       border-radius: 12px;
+       text-align: center;
+       height:auto;
+     
+       background-color:#A435F0;
+     
+    }
+    #nav--two:hover{
+        background-color:white;
+        cursor: pointer;
+        border:1px solid #A435F0;
+            }
+            #nav--three{
+                font-weight: 500;
+            }
+             #nav--four{
+                font-weight: 500;
+            }
+       .main{
+        width:100%;
+        height:80px;
+        background-color: #1e0a33;
+        color:#ffffff;
+       } 
+       .main h1{
+        padding:20px;
+       }
+       .main1{
+        display: grid;
+        grid-template-columns:300px 300px 300px;
+        height:70px;
+        gap:30px;
+       margin:50px;
+       margin-left: 200px;
+    
+       } 
+      
+       .box{
+         background-color:#f1e8fc;
+          border-radius: 12px;
+         padding:20px;
+         color:#6d1fb8;
+         border:1px solid #6d1fb8;;
+       }
+       .box1{
+         background-color:#f1e8fc;
+          border-radius: 12px;
+         padding:20px;
+           color:#6d1fb8;
+           border:1px solid #6d1fb8;;
+       }
+       .box2{
+         background-color:#f1e8fc;
+          border-radius: 12px;
+         padding:20px;
+           color:#6d1fb8;
+             border:1px solid #6d1fb8;;
+       }
+       .main2{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;
+         margin:30px;
+        gap:10px;
+        
+       }
+       .box3{
+         background-color: #ffffff;
+         height:450px;
+          border:1px solid #e4d8f5;
+         border-radius: 20px;
+         display:flex;
+         gap:10px;
+         flex-direction:column;}
+       .box3 h1{
+           width:100%;
+           height:200px;
+           background-color: #e3e6fb;
+         border-top-left-radius: 20px;
+          border-top-right-radius: 20px;
+         font-size: 3rem;
+            font-weight:600;
+            text-align: center;
+            align-content: center;
+       }
+       .box4 {
+         width: 250px;
+    height: 8px;
+    background-color:#e8e0f3;
+    border-radius: 20px;
+    
+       }
+       .box4-fill{
+          width: 50%;
+    height: 100%;
+    background-color: #A435F0;
+    border-radius: 20px;
+       }
+       .box3{
+        color:#3730a3;
+       }
+       .box3 p{
+        padding-left:30px;
+       }
+       .box4{
+        margin-left:30px;
+       }
+       .box3 button{
+        width:150px;
+        height:50px;
+        background-color: #a435f0;
+        border-radius: 10px;
+        color:white;
+       margin-left: 130px;
+       }
+       .box5{
+        background-color:#ffffff ;
+         border-radius: 20px;
+         display:flex;
+         height:450px;
+         gap:10px;
+         border:1px solid #e4d8f5;
+         flex-direction:column;
+         color:#993c1d;
+        } .box6{
+        margin-left:30px;
+       }
+       .box8{
+        margin-left:30px;
+       }
+          .box5 h1{
+           width:100%;
+           height:200px;
+           background-color: #fde8d8;
+         border-top-left-radius: 20px;
+          border-top-right-radius: 20px;
+         font-size: 3rem;
+            font-weight:600;
+            text-align: center;
+            align-content: center;
+       }
+        .box5 p{
+        padding-left:30px;
+       }
+        .box5 button{
+        width:150px;
+        height:50px;
+        background-color: #a435f0;
+        border-radius: 10px;
+        color:white;
+       margin-left: 130px;
+       }
+       .box6 {
+         width: 250px;
+    height: 8px;
+    background-color: #e8e0f3;
+    border-radius: 20px;
+    
+       }  .box7 p{
+        padding-left:30px;
+       }
+       .box6-fill{
+          width: 75%;
+    height: 100%;
+    background-color: #993c1d;
+    border-radius: 20px;
+       }
+        .box7{
+        background-color:#ffffff ;
+         border-radius: 20px;
+
+         display:flex;
+         height:450px;
+         gap:10px;
+         border:1px solid #e4d8f5 ;
+         flex-direction:column;
+         color:#085041;
+        }
+        .box7 h1{
+           width:100%;
+           height:200px;
+           background-color: #dff3e8;
+         border-top-left-radius: 20px;
+          border-top-right-radius: 20px;
+         font-size: 3rem;
+            font-weight:600;
+            text-align: center;
+            align-content: center;
+       }
+        .box7 button{
+        width:150px;
+        height:50px;
+        background-color: #1d9e75;
+        border-radius: 10px;
+        color:white;
+       margin-left: 130px;
+       }
+       .box8 {
+         width: 250px;
+    height: 8px;
+    background-color:#e8e0f3;
+    border-radius: 20px;
+    
+       }
+       .box8-fill{
+          width: 100%;
+    height: 100%;
+    background-color:#085041;
+    border-radius: 20px;
+       }
+      .search{
+       margin-left:50px;
+       display:flex;
+       justify-content: space-evenly;
+       align-items: center;
+      }
+      .grid1 video{
+        width:500px;
+        border-radius: 12px;
+      }
+     .card {
+      display:flex;
+      flex-direction: column;
+      width:300px;
+      height:350px;
+     background: linear-gradient(145deg, #f7f8fa 0%, #c9ccd4 40%, #eef0f3 60%, #aeb2bd 100%);
+  border: 1px solid #ffffff;
+   
+      border-radius: 20px;
+      text-align: center;
+      padding:30px;
+      box-sizing: border-box;
+      color: #1e0a33;
+       animation :flip;
+   animation-timing-function:ease-in;
+   animation-duration: 5s;
+   animation-delay: 0s;
+   animation-iteration-count: infinite;
+     }
+     @keyframes flip{
+       0%, 100% {
+        
+        transform: translateY(0)     rotateY(0deg); }
+  25%      { transform: translateY(-14px) rotateY(14deg); }
+  50%      { transform: translateY(-20px) rotateY(0deg); }
+  75%      { transform: translateY(-14px) rotateY(-14deg); }
+}
+     
+      #card1{
+        width:100px;
+        height:30px;
+        border-radius:12px;
+     
+        margin-top: 40%;
+        margin-left: 30%;
+      }
+      .card p{
+        padding-top:10px;
+      }
+      h3{
+              margin-left: 50px;;
+      }
+    </style>
